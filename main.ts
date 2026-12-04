@@ -1,35 +1,49 @@
-// news-image-20261204 entry program (Node 22, standard library only).
+// Entry program for make.fun bounty news-image-20261204 (v2 re-entry).
 //
-// The picture is a static asset shipped in this repository: the program
-// copies it to /output/entry.png (or $MAKEFUN_OUTPUT_DIR when set, for
-// local runs). It needs no network and writes identical bytes every run.
-//
-//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+// The image is rendered in advance (see render.py) and shipped in this
+// repository as entry.png. This program only checks that the shipped file
+// is a whole PNG inside the competition's limits and copies it to the
+// output directory. It uses the Node 22 standard library only, touches
+// no network, and writes the same bytes on every run.
 
-import { copyFileSync, existsSync, mkdirSync, readFileSync } from "node:fs";
-import { join } from "node:path";
+import { createHash } from "node:crypto";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const repoRoot = new URL(".", import.meta.url).pathname;
-const picture = join(repoRoot, "entry.png");
+const PNG_MAGIC = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+const MAX_BYTES = 1048576;
+const MAX_SIDE = 1024;
+
+function fail(message: string): never {
+  throw new Error(`entry.png rejected: ${message}`);
+}
+
+const here = dirname(fileURLToPath(import.meta.url));
+const bytes = readFileSync(join(here, "entry.png"));
+
+if (bytes.length === 0 || bytes.length > MAX_BYTES) {
+  fail(`size ${bytes.length} bytes is outside 1..${MAX_BYTES}`);
+}
+if (!bytes.subarray(0, 8).equals(PNG_MAGIC)) {
+  fail("not a PNG file");
+}
+// The IHDR chunk starts at byte 8: length (4), "IHDR" (4), then width
+// and height as big-endian uint32 at offsets 16 and 20.
+if (bytes.length < 24 || bytes.toString("latin1", 12, 16) !== "IHDR") {
+  fail("missing IHDR chunk");
+}
+const width = bytes.readUInt32BE(16);
+const height = bytes.readUInt32BE(20);
+if (width === 0 || height === 0 || width > MAX_SIDE || height > MAX_SIDE) {
+  fail(`dimensions ${width}x${height} exceed ${MAX_SIDE}x${MAX_SIDE}`);
+}
+
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
-const target = join(outDir, "entry.png");
+mkdirSync(outDir, { recursive: true });
+const outPath = join(outDir, "entry.png");
+writeFileSync(outPath, bytes);
 
-// Read the picture once and refuse to ship a broken one: it must be a
-// whole PNG inside the gate's limits (at most 1 MiB, at most 1024x1024).
-const data = readFileSync(picture);
-const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
-if (data.length < 24 || !PNG_SIGNATURE.every((byte, i) => data[i] === byte)) {
-  throw new Error("entry.png is not a PNG");
-}
-const width = data.readUInt32BE(16);
-const height = data.readUInt32BE(20);
-if (data.length > 1048576) {
-  throw new Error(`entry.png is ${data.length} bytes (max 1048576)`);
-}
-if (width > 1024 || height > 1024) {
-  throw new Error(`entry.png is ${width}x${height} (max 1024x1024)`);
-}
-
-if (!existsSync(outDir)) mkdirSync(outDir, { recursive: true });
-copyFileSync(picture, target);
-console.error(`wrote ${target} (${data.length} bytes, ${width}x${height})`);
+const sha = createHash("sha256").update(bytes).digest("hex");
+console.log(`wrote ${outPath}: ${width}x${height}, ${bytes.length} bytes`);
+console.log(`sha256: ${sha}`);

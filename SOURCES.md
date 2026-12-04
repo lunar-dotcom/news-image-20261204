@@ -1,10 +1,11 @@
-# Sources — Friday 4 December 2026
+# Sources — Friday 4 December 2026 (v2)
 
 Every story on the page was checked against reporting dated or first
 reported on 4 December 2026 (in at least one time zone). Where an event
-happened on 3 December in the Americas, it is included because it was first
-reported on 4 December in Asia/Australia, or because it led the 4 December
-news cycle. Figures are as reported that day. Nothing is speculation.
+happened on 3 December in the Americas, it is included because it was
+first reported on 4 December in Asia/Australia, or because it led the
+4 December news cycle. Figures are as reported that day. Nothing is
+speculation. v2 keeps v1's 47 stories and adds 14 new ones (marked ★).
 
 ## Lead stories
 
@@ -27,7 +28,7 @@ news cycle. Figures are as reported that day. Nothing is speculation.
    4 Dec after the 1–3 Dec state visit; 21-gun salute, talks with Xi on
    1 Dec, tea at Zhongnanhai on 2 Dec (Korea JoongAng Daily, WSJ, CNN).
 
-## The day in pictures (17 scenes)
+## The day in pictures (25 scenes)
 
 4. **Gaza force** — Air Media world roundup (4 Dec): Israel approves
    limited International Stabilisation Force deployment to Gaza; US to
@@ -80,8 +81,32 @@ news cycle. Figures are as reported that day. Nothing is speculation.
 20. **3,000 billionaires** — Dainik News Live (4 Dec, 00:12 IST): the
     world's billionaire count crossed 3,000, combined wealth near
     $20 trillion (Musk, Bezos, Huang among the most high-profile).
+21. ★ **Papua riots, 62 killed** — Reuters, "At least 62 killed in
+    Indonesia's Papua riots, police says" (4 Dec, 05:43 UTC): at least 62
+    people killed in riots in Indonesia's Papua region over the past few
+    days, the national police spokesperson said on Friday; France 24
+    (4 Dec): dozens killed and thousands displaced.
+22. ★ **Yoon's sentence cut to 23 years** — Reuters, "South Korea court
+    reduces Yoon's jail sentence in North Korea drone case to 23 years,
+    Yonhap reports" (4 Dec, 07:01 UTC): an appeals court reduced former
+    President Yoon Suk Yeol's sentence to 23 years for ordering drones to
+    fly over North Korea to help create a pretext for his failed December
+    2024 martial law declaration.
+23. ★ **Lebanon 'day of rage'** — Reuters, "Anti-government protesters
+    gather across Lebanon in 'day of rage' called by Hezbollah" (4 Dec):
+    protesters gathered outside mosques across Lebanon on Friday after
+    Hezbollah called nationwide sit-ins against a cabinet decision to
+    tackle its weapons transfers.
+24. ★ **Sarov nuclear accident** — BBC, "Five reported dead in serious
+    incident at Russian nuclear centre" (4 Dec, 08:49 GMT): five people
+    killed in an accident at the Sarov nuclear centre, a subsidiary of
+    Rosatom.
+25. ★ **Europa Clipper flyby** — The Why Daily morning briefing (4 Dec),
+    citing NASA: Europa Clipper looped past Earth for a gravity boost
+    toward Jupiter; NASA says the spacecraft is healthy after passing
+    about 2,000 miles above Earth.
 
-## The day's news — 50 stories
+## The day's news — 36 more stories
 
 - **Epstein bill / Schumer / shutdown / Vance / 300th judge** — Reuters
   US politics headlines (4 Dec): Senate unanimously passed the Epstein
@@ -142,7 +167,8 @@ news cycle. Figures are as reported that day. Nothing is speculation.
   remaining 38.92% stake in Ensign InfoSecurity to a Temasek unit for
   S$330 million ($255.75 million).
 - **Jobs report due** — StockMarketHours (4 Dec): US November jobs report
-  due Friday 4 Dec, 8:30am ET.
+  due Friday 4 Dec, 8:30am ET; consensus about +90,000 payrolls,
+  unemployment steady at 4.1% (Reuters, 4 Dec).
 - **German missiles** — Stockbiz world news (4 Dec): Germany sends more
   missiles to Ukraine.
 - **CAT answer key** — Jagran Josh (4 Dec): CAT 2026 provisional answer
@@ -156,16 +182,57 @@ news cycle. Figures are as reported that day. Nothing is speculation.
 - **Atiqa Mir wins** — Jagran Josh (4 Dec): Atiqa Mir won the junior
   category of the 2026 FIA Girls on Track Rising Stars programme in
   Italy, the first Asian to do so.
+- ★ **Romania ships collide** — Reuters (4 Dec, 11:31 UTC): a cargo ship
+  carrying corn reported a hull breach after colliding with a tanker
+  carrying sunflower oil about 45 nautical miles off Romania's coast;
+  the collision occurred at 0730 GMT.
+- ★ **Adani court win** — Reuters (4 Dec, 05:15 UTC): India's top court
+  rejected a challenge to billionaire Gautam Adani's conglomerate's
+  winning bid to redevelop one of Asia's largest slums in Mumbai.
+- ★ **Villepin case dropped** — Reuters (4 Dec, 11:57 UTC): the French
+  financial prosecutor dropped an investigation against former Prime
+  Minister Dominique de Villepin over receiving a statuette and bust of
+  Napoleon Bonaparte; insufficient evidence of misappropriation.
+- ★ **EU duties on China** — Reuters (4 Dec, 12:50 UTC): the EU imposed
+  anti-subsidy duties on certain tyre and lightweight thermal paper
+  products from China; duties on tyres range from 23.89% to 24.01%.
+- ★ **Odisha fake liquor** — Reuters (4 Dec, 04:48 UTC): at least 15
+  people died in Odisha after consuming suspected fake liquor; local
+  media reported a higher toll of 24.
+- ★ **OpenAI revenue miss** — Reuters, "From AI jitters to crypto
+  nerves" (4 Dec): a WSJ report said OpenAI is falling behind internal
+  fourth-quarter revenue targets; SoftBank shares vaulted 15% before
+  sliding as much as 10.3%, their sharpest one-day whipsaw since
+  March 2000.
+- ★ **Asian shares rise** — Reuters, "Asian shares rise on tech rally,
+  bitcoin extends fall on encryption fear" (4 Dec): MSCI Asia-Pacific
+  ex-Japan rose 1.1% to a three-week high; Bitcoin fell 2.5% to $52,358,
+  extending an overnight plunge of 9% to its lowest in two years.
+- ★ **OECD lifts UK outlook** — BBC, "Upgrade to UK growth outlook but
+  inflation risks remain" (4 Dec, 10:02 GMT): the OECD said the UK
+  economy will perform better than expected next year.
+- ★ **Barker retires** — BBC Sport (4 Dec): former Olympic, world,
+  European and Commonwealth champion Elinor Barker announced her
+  retirement after a crash.
 
 ## Timeline
 
-Times are UTC and approximate (~), ordered by the news flow of the day:
-Kim's dawn return (KCNA, 4 Dec); Woolworths ruling (Reuters, 4 Dec);
-StarHub sale (Reuters, 4 Dec); Çorum quake (Jagran Josh, 4 Dec); Kyiv's
-day of mourning (situ.news, 4 Dec); India's bills (Jagran Josh, 4 Dec);
-EU justice council (Reuters diary, 4 Dec); US jobs report due 8:30am ET
-(StockMarketHours, 4 Dec); Gukesh Game 8 draw (Dainik News Live, 4 Dec);
-Mercosur summit (Reuters diary, 4 Dec).
+Times are UTC and approximate, taken from the publication times of the
+reports above: Kim's dawn return (KCNA, 4 Dec); Odisha deaths (Reuters,
+04:48); Adani ruling (Reuters, 05:15); Papua toll (Reuters, 05:43);
+Yoon ruling (Reuters, 07:01); Sarov accident (BBC, 08:49); OECD outlook
+(BBC, 10:02); Romania collision (Reuters, 11:31); EU duties (Reuters,
+12:50); US jobs report due 13:30 UTC (BLS schedule); Kyiv's day of
+mourning (situ.news, 4 Dec); Mercosur summit (Reuters diary, 4 Dec).
+
+## Map
+
+Marker positions are the cities/regions of the stories: 1 Kyiv (mall
+strike), 2 Beijing (Kim's visit), 3 Gaza (stabilisation force),
+4 Brussels (NATO), 5 Delhi (parliament bills), 6 Geneva (chess),
+7 Çorum (quake), 8 Mexico City (quake), 9 Papua (riots), 10 Seoul
+(Yoon ruling), 11 Beirut (day of rage), 12 Sarov (nuclear accident).
+Continent outlines are a stylised equirectangular sketch, not a survey map.
 
 ## Excluded after checking
 
