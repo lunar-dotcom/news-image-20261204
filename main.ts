@@ -1,4 +1,4 @@
-// Entry program for the make.fun bounty news-image-20261204 (v3 re-entry).
+// Entry program for the make.fun bounty news-image-20261204 (v4 re-entry).
 //
 // "The World in One Day — Friday 4 December 2026" is drawn in advance
 // (see render.py) and shipped in this repository as entry.png. All this
